@@ -1065,7 +1065,8 @@
                       "examples/concepts/tools/search/serper",
                       "examples/concepts/tools/search/tavily",
                       "examples/concepts/tools/search/wikipedia",
-                      "examples/concepts/tools/search/bravesearch"
+                      "examples/concepts/tools/search/bravesearch",
+                      "examples/concepts/tools/search/bravesearch_advanced"
                     ]
                   },
                   {
